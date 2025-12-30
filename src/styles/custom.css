@@ -114,3 +114,7 @@
 .btn-portfolio:hover {
   filter: brightness(1.1);
 }
+
+.page-content {
+  padding-top: 50px;
+}

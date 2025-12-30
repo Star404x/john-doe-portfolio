@@ -1,10 +1,17 @@
 import { NavLink } from "react-router-dom";
 
 export default function Header() {
+  const closeMenu = () => {
+    const menu = document.getElementById("navbarNav");
+    if (menu.classList.contains("show")) {
+      menu.classList.remove("show");
+    }
+  };
+
   return (
-    <header className="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+    <nav className="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
       <div className="container">
-        <NavLink className="navbar-brand fw-semibold" to="/">
+        <NavLink to="/" className="navbar-brand">
           John Doe
         </NavLink>
 
@@ -12,57 +19,36 @@ export default function Header() {
           className="navbar-toggler"
           type="button"
           data-bs-toggle="collapse"
-          data-bs-target="#mainNav"
-          aria-controls="mainNav"
+          data-bs-target="#navbarNav"
+          aria-controls="navbarNav"
           aria-expanded="false"
-          aria-label="Ouvrir le menu"
+          aria-label="Toggle navigation"
         >
           <span className="navbar-toggler-icon" />
         </button>
 
-        <nav className="collapse navbar-collapse" id="mainNav">
-          <ul className="navbar-nav ms-auto gap-lg-2 text-uppercase">
+        <div className="collapse navbar-collapse" id="navbarNav">
+          <ul className="navbar-nav ms-auto text-uppercase">
             <li className="nav-item">
-              <NavLink
-                to="/"
-                end
-                className={({ isActive }) =>
-                  "nav-link navlink-ux" + (isActive ? " active" : "")
-                }
-              >
+              <NavLink to="/" className="nav-link" onClick={closeMenu}>
                 Home
               </NavLink>
             </li>
 
             <li className="nav-item">
-              <NavLink
-                to="/services"
-                className={({ isActive }) =>
-                  "nav-link navlink-ux" + (isActive ? " active" : "")
-                }
-              >
+              <NavLink to="/services" className="nav-link" onClick={closeMenu}>
                 Services
               </NavLink>
             </li>
 
             <li className="nav-item">
-              <NavLink
-                to="/portfolio"
-                className={({ isActive }) =>
-                  "nav-link navlink-ux" + (isActive ? " active" : "")
-                }
-              >
+              <NavLink to="/portfolio" className="nav-link" onClick={closeMenu}>
                 Portfolio
               </NavLink>
             </li>
 
             <li className="nav-item">
-              <NavLink
-                to="/contact"
-                className={({ isActive }) =>
-                  "nav-link navlink-ux" + (isActive ? " active" : "")
-                }
-              >
+              <NavLink to="/contact" className="nav-link" onClick={closeMenu}>
                 Contact
               </NavLink>
             </li>
@@ -70,16 +56,15 @@ export default function Header() {
             <li className="nav-item">
               <NavLink
                 to="/mentions-legales"
-                className={({ isActive }) =>
-                  "nav-link navlink-ux" + (isActive ? " active" : "")
-                }
+                className="nav-link"
+                onClick={closeMenu}
               >
                 Mentions légales
               </NavLink>
             </li>
           </ul>
-        </nav>
+        </div>
       </div>
-    </header>
+    </nav>
   );
 }
