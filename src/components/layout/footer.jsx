@@ -47,7 +47,7 @@ export default function Footer() {
             <ul className="list-unstyled">
               <li><Link className="footer-link" to="/">Accueil</Link></li>
               <li><Link className="footer-link" to="/services">Services</Link></li>
-              <li><Link className="footer-link" to="/realisations">Réalisations</Link></li>
+              <li><Link className="footer-link" to="/portfolio">Réalisations</Link></li>
               <li><Link className="footer-link" to="/contact">Contact</Link></li>
               <li><Link className="footer-link" to="/mentions-legales">Mentions légales</Link></li>
             </ul>
@@ -56,9 +56,9 @@ export default function Footer() {
           <div className="col-12 col-lg-4">
             <h3 className="h5 fw-semibold">Dernières réalisations</h3>
             <ul className="list-unstyled">
-              <li><Link className="footer-link" to="/realisations">Projet 1</Link></li>
-              <li><Link className="footer-link" to="/realisations">Projet 2</Link></li>
-              <li><Link className="footer-link" to="/realisations">Projet 3</Link></li>
+              <li><Link className="footer-link" to="/portfolio">Projet 1</Link></li>
+              <li><Link className="footer-link" to="/portfolio">Projet 2</Link></li>
+              <li><Link className="footer-link" to="/portfolio">Projet 3</Link></li>
             </ul>
           </div>
         </div>

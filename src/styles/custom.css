@@ -98,3 +98,19 @@
   box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15);
 }
 
+/* Cards Portfolio : hover fond #efefef + ombre */
+.portfolio-card {
+  transition: background-color 0.2s ease, box-shadow 0.2s ease;
+}
+.portfolio-card:hover {
+  background-color: #efefef;
+  box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15);
+}
+
+/* Bouton Portfolio : doit s'éclaircir au survol */
+.btn-portfolio {
+  transition: filter 0.2s ease;
+}
+.btn-portfolio:hover {
+  filter: brightness(1.1);
+}

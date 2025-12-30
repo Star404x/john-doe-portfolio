@@ -47,12 +47,12 @@ export default function Header() {
 
             <li className="nav-item">
               <NavLink
-                to="/realisations"
+                to="/portfolio"
                 className={({ isActive }) =>
                   "nav-link navlink-ux" + (isActive ? " active" : "")
                 }
               >
-                Réalisations
+                Portfolio
               </NavLink>
             </li>
 
