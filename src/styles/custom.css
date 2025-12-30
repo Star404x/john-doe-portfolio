@@ -67,3 +67,34 @@
   width: 100%;
   background: #0d6efd; /* bootstrap primary */
 }
+/* Bandeau image en haut (Services / Portfolio etc.) */
+.page-banner {
+  height: 260px;
+  background: url("/public/images/banner.jpg") center/cover no-repeat;
+}
+
+/* Trait bleu sous titre */
+.banner-line {
+  height: 4px;
+  width: 380px;
+  max-width: 80%;
+  background: #0d6efd; /* bootstrap primary */
+}
+
+/* Icône au-dessus des cards */
+.service-icon i {
+  font-size: 42px;
+  color: #0d6efd;
+}
+
+/* Effets demandés sur les Cards */
+.service-card {
+  border: 1px solid rgba(0, 0, 0, 0.125);
+  transition: background-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.service-card:hover {
+  background-color: #efefef;
+  box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15);
+}
+
