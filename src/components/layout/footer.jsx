@@ -45,9 +45,9 @@ export default function Footer() {
           <div className="col-12 col-lg-4">
             <h3 className="h5 fw-semibold">Pages</h3>
             <ul className="list-unstyled">
-              <li><Link className="footer-link" to="/">Accueil</Link></li>
+              <li><Link className="footer-link" to="/">Home</Link></li>
               <li><Link className="footer-link" to="/services">Services</Link></li>
-              <li><Link className="footer-link" to="/portfolio">Réalisations</Link></li>
+              <li><Link className="footer-link" to="/portfolio">Portfolio</Link></li>
               <li><Link className="footer-link" to="/contact">Contact</Link></li>
               <li><Link className="footer-link" to="/mentions-legales">Mentions légales</Link></li>
             </ul>
@@ -56,9 +56,12 @@ export default function Footer() {
           <div className="col-12 col-lg-4">
             <h3 className="h5 fw-semibold">Dernières réalisations</h3>
             <ul className="list-unstyled">
-              <li><Link className="footer-link" to="/portfolio">Projet 1</Link></li>
-              <li><Link className="footer-link" to="/portfolio">Projet 2</Link></li>
-              <li><Link className="footer-link" to="/portfolio">Projet 3</Link></li>
+              <li><Link to="/portfolio" className="text-light text-decoration-none">Fresh Food</Link></li>
+              <li><Link to="/portfolio" className="text-light text-decoration-none">Restaurant Akira</Link></li>
+              <li><Link to="/portfolio" className="text-light text-decoration-none">Espace bien-être</Link></li>
+              <li><Link to="/portfolio" className="text-light text-decoration-none">SEO</Link></li>
+              <li><Link to="/portfolio" className="text-light text-decoration-none">Création d’une API</Link></li>
+              <li><Link to="/portfolio" className="text-light text-decoration-none">Maquette d’un site</Link></li>
             </ul>
           </div>
         </div>

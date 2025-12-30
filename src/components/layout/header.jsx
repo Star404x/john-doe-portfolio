@@ -30,7 +30,7 @@ export default function Header() {
                   "nav-link navlink-ux" + (isActive ? " active" : "")
                 }
               >
-                Accueil
+                Home
               </NavLink>
             </li>
 
